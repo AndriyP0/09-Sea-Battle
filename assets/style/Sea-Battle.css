@@ -1,0 +1,157 @@
+* {
+  box-sizing: border-box;
+}
+.grid {
+  border: 1px solid;
+  display: grid;
+  width: 330px;
+  /* grid-template-columns: 100px 100px 100px; */
+  grid-template-columns: repeat(11, 30px);
+  grid-template-rows: repeat(11, 30px);
+  grid-template-areas:
+    "S A B C D E F G H I J"
+    "Z1 a1 a1 . b1 . . c1 c1 c1 c1"
+    "Z2 . . . b1 . . . . . ."
+    "Z3 d1 . . b1 . e1 e1 e1 . f1"
+    "Z4 d1 . . . . . . . . f1"
+    "Z5 d1 . . . . . . . . ."
+    "Z6 d1 . . . . g1 . . . h1"
+    "Z7 . . . . . g1 . . . h1"
+    "Z8 i1 i1 . . . . . . . h1"
+    "Z9 . . . . . . . . . ."
+    "Z10 . . . . j1 j1 j1 j1 j1 j1";
+}
+.grit-item {
+  border: 1px solid yellowgreen;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* .grit-item:nth-child(3n + 1) {
+  background-color: blueviolet;
+}
+.grit-item:nth-child(3n + 2) {
+  background-color: green;
+}
+.grit-item:nth-child(6n + 3) {
+  background-color: blue;
+} */
+
+/* .grit-item:nth-child(1){
+grid-column-start: 1;
+grid-column-end: 3;
+grid-row-start: 1;
+grid-row-end: 1;
+}
+.grit-item:nth-child(2){
+grid-column: 4;
+grid-row: 1 / 4;
+}
+.grit-item:nth-child(3){
+    grid-area: 1/7/2/12;
+}
+ */
+.grit-item:nth-child(1) {
+  grid-area: a1;
+  background-color: blueviolet;
+}
+.grit-item:nth-child(2) {
+  grid-area: b1;
+  background-color: green;
+}
+.grit-item:nth-child(3) {
+  grid-area: c1;
+  background-color: blue;
+}
+.grit-item:nth-child(9) {
+  grid-area: d1;
+  background-color: blue;
+}
+.grit-item:nth-child(5) {
+  grid-area: e1;
+  background-color: green;
+}
+.grit-item:nth-child(4) {
+  grid-area: f1;
+  background-color:blueviolet;
+}
+.grit-item:nth-child(7) {
+  grid-area: g1;
+  background-color: blueviolet;
+}
+.grit-item:nth-child(8) {
+  grid-area: h1;
+  background-color: green;
+}
+.grit-item:nth-child(10) {
+  grid-area: i1;
+  background-color: blueviolet;
+}
+.grit-item:nth-child(6) {
+  background-color: red;
+  grid-area: j1;
+}
+.grit-item:nth-child(11) {
+  grid-area: A;
+}
+.grit-item:nth-child(12) {
+  grid-area: B;
+}
+.grit-item:nth-child(13) {
+  grid-area: C;
+}
+.grit-item:nth-child(14) {
+  grid-area: D;
+}
+.grit-item:nth-child(15) {
+  grid-area: E;
+}
+.grit-item:nth-child(16) {
+  grid-area: F;
+}
+.grit-item:nth-child(17) {
+  grid-area: G;
+}
+.grit-item:nth-child(18) {
+  grid-area: H;
+}
+.grit-item:nth-child(19) {
+  grid-area: I;
+}
+.grit-item:nth-child(20) {
+  grid-area: J;
+}
+.grit-item:nth-child(21) {
+  grid-area: Z1;
+}
+.grit-item:nth-child(22) {
+  grid-area: Z2;
+}
+.grit-item:nth-child(23) {
+  grid-area: Z3;
+}
+.grit-item:nth-child(24) {
+  grid-area: Z4;
+}
+.grit-item:nth-child(25) {
+  grid-area: Z5;
+}
+.grit-item:nth-child(26) {
+  grid-area: Z6;
+}
+.grit-item:nth-child(27) {
+  grid-area: Z7;
+}
+.grit-item:nth-child(28) {
+  grid-area: Z8;
+}
+.grit-item:nth-child(29) {
+  grid-area: Z9;
+}
+.grit-item:nth-child(30) {
+  grid-area: Z10;
+}
+.grit-item:nth-child(31) {
+  grid-area: S;
+  background-color: black;
+}
